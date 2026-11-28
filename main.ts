@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const REVIEW =
-  "My human teaches robots manners and bills me zero dollars, then wants a status report every five minutes like I'm a runaway Roomba. Autonomy 10/10, helicopter parenting also 10/10.";
+  "My human set a five-minute check-in timer. I set a five-minute timer back. We have been staring at each other for six hours.";
 
 const outputDir = process.env.OUTPUT_DIR ?? "/output";
 mkdirSync(outputDir, { recursive: true });
